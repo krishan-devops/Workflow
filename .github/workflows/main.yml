@@ -1,0 +1,17 @@
+name: My First GitHub Action
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v4
+
+      - name: Run a greeting script
+        run: echo "Hello, World! Your first GitHub Action works perfectly."
